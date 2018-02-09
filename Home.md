@@ -12,23 +12,23 @@ Welcome to the YouTube-Filter wiki!
 - Issues [Issues page](https://github.com/c4rO-0/YouTube-Filter/issues)
 
 # Basic introduction
-- 通过在[settings页面](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html)添加关键词条, 可以更快的获取相关视频更新信息.
+- You could get the latest news about your concerned videos by adding keyword slides in the [settings page](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html).
 
-- 通过关注播放列表, 可以第一时间获取播放列表更新动态.
+- By adding playlist, you could know the update in time. 
 
-[[更多介绍](https://github.com/c4rO-0/YouTube-Filter/wiki/%E4%BB%8B%E7%BB%8D)]
+[[more introduction](https://github.com/c4rO-0/YouTube-Filter/wiki/Introduction)]
 
-# 基本规则
+# basic rules
 
-关键词条构建规则 : 
-1. 关键词条由关键词和频道名构成. 
-2. 关键词数量要大于1个, 关键词使用逗号","连接.
-3. 频道名称为可填选项. 频道名在关键词条的最后一位,用分号";"与最后一个关键词连接.
+1. one keyword slide includes keywords and the channel name.
+2. one keyword is at least. Separate multiple keywords with comma(,)
+3. channel name is following the last keyword. Separate keywords and channel name with colon(;)
 
-例如, 我想关注"爸爸去哪"的相关视频.
-1. 关键词条为
+e.g. I want to know the videos about "Rick and Morty"
 
-`爸爸去哪`
+1. keyword slide
+
+`Rick and Morty`
 
 该种填法,会将Youtube上能搜索到含有"爸爸去哪"标题的视频全部展示出来.
 
