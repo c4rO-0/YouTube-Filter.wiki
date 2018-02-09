@@ -5,13 +5,13 @@ Welcome to the YouTube-Filter wiki!
 ---
 
 
-# 导向
+# Guidance
 
-- 开发者 [README](https://github.com/c4rO-0/YouTube-Filter)
-- 用户指南 [维基页面(本页面)](https://github.com/c4rO-0/YouTube-Filter/wiki/%E4%B8%BB%E9%A1%B5) 
-- 用户反馈 [反馈页面](https://github.com/c4rO-0/YouTube-Filter/issues)
+- Developer [README](https://github.com/c4rO-0/YouTube-Filter/blob/master/README_en.md)
+- User [wiki page (current page)](https://github.com/c4rO-0/YouTube-Filter/wiki) 
+- Issues [Issues page](https://github.com/c4rO-0/YouTube-Filter/issues)
 
-# 基本介绍
+# Basic introduction
 - 通过在[settings页面](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html)添加关键词条, 可以更快的获取相关视频更新信息.
 
 - 通过关注播放列表, 可以第一时间获取播放列表更新动态.
