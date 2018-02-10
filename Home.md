@@ -30,35 +30,35 @@ e.g. I want to know the videos about "Rick and Morty"
 
 `Rick and Morty`
 
-该种填法,会将Youtube上能搜索到含有"爸爸去哪"标题的视频全部展示出来.
+This will show all the videos, whose titles includes "Rick and Morty".
 
 
-2. 关键词为
+2. keyword slide
 
-`爸爸去哪,期完整版`
+`Rick and Morty,(Season 3)`
 
-会将标题含有"爸爸去哪"和"期完整版"的视频展示出来.
+This will show all the videos, whose titles includes both "Rick and Morty" and "(Season 3)".
 
-3. 关键词为
+3. keyword slide
 
-`爸爸去哪,期完整版;湖南卫视芒果TV官方频道 China HunanTV Official Channel`
+`Rick And Morty;Adult Swim`
 
-会将湖南卫视频道发布的标题含有"爸爸去哪"和"期完整版"的视频展示出来.
+This will show all the videos, whose titles includes both "Rick And Morty" in "Adult Swim" channnel.
 
-[[更多规则](https://github.com/c4rO-0/YouTube-Filter/wiki/%E8%A7%84%E5%88%99)]
+[[More rules](https://github.com/c4rO-0/YouTube-Filter/wiki/Introduction)]
 
-## 基本程序结构
-本插件使用javascript开发. 总共分为5部分.
+## Basic structure of program files
+This extension is mainly coded by JavaScript. The files are divided into 5 parts.
 
-**内核(core)** : 储存公用函数.
+**core** : public functions.
 
-**设置页面(settings)** : 设置页面的脚本和html.
+**settings** : the scrips and HTML for "settings" page.
 
-**后台运行(background)** : 查询网址, 过滤等指令执行的地方.
+**background** : searching keywords, sending message to tags.
 
-**content** : 在youtube订阅页面执行的脚本.
+**content** : the scripts for youtube.com/feed/subscriptions page.
 
-**图标弹窗(popup)** : 
+**popup** : Who knows?
 
-[[更多规则](https://github.com/c4rO-0/YouTube-Filter/wiki/%E7%A8%8B%E5%BA%8F%E7%BB%93%E6%9E%84)]
+[[更多规则](https://github.com/c4rO-0/YouTube-Filter/wiki/Structure)]
 
