@@ -20,7 +20,7 @@ Welcome to the YouTube-Filter wiki!
 
 # basic rules
 
-1. one keyword slide includes keywords and the channel name.
+1. one keyword entry includes keywords and the channel name.
 2. one keyword is at least. Separate multiple keywords with comma(,)
 3. channel name is following the last keyword. Separate keywords and channel name with colon(;)
 
