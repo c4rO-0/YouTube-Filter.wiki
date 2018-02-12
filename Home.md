@@ -20,45 +20,45 @@ Welcome to the YouTube-Filter wiki!
 
 # basic rules
 
-1. one keyword entry includes keywords and the channel name.
-2. one keyword is at least. Separate multiple keywords with comma(,)
+1. one keyword entry includes any number of keywords and one channel name.
+2. at least one keyword required. multiple keywords should be separated with comma(,)
 3. channel name is following the last keyword. Separate keywords and channel name with colon(;)
 
 e.g. I want to know the videos about "Rick and Morty"
 
-1. keyword slide
+1. keyword entry
 
 `Rick and Morty`
 
 This will show all the videos, whose titles includes "Rick and Morty".
 
 
-2. keyword slide
+2. keyword entry
 
 `Rick and Morty,(Season 3)`
 
 This will show all the videos, whose titles includes both "Rick and Morty" and "(Season 3)".
 
-3. keyword slide
+3. keyword entry
 
 `Rick And Morty;Adult Swim`
 
-This will show all the videos, whose titles includes both "Rick And Morty" in "Adult Swim" channnel.
+This will show all the videos, whose titles includes "Rick And Morty" in "Adult Swim" channel.
 
 [[More rules](https://github.com/c4rO-0/YouTube-Filter/wiki/Introduction)]
 
 ## Basic structure of program files
-This extension is mainly coded by JavaScript. The files are divided into 5 parts.
+This extension is mainly coded in JavaScript. The files are divided into 5 parts.
 
 **core** : public functions.
 
-**settings** : the scrips and HTML for "settings" page.
+**settings** : the scripts, HTML and css file for "settings" page.
 
 **background** : searching keywords, sending message to tags.
 
-**content** : the scripts for youtube.com/feed/subscriptions page.
+**content** : the scripts for youtube.com/feed/subscriptions page. (unfinished)
 
-**popup** : Who knows?
+**popup** : the scripts, HTML and css file for "popup" page.
 
 [[更多规则](https://github.com/c4rO-0/YouTube-Filter/wiki/Structure)]
 
