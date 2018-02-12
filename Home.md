@@ -12,7 +12,7 @@ Welcome to the YouTube-Filter wiki!
 - Issues [Issues page](https://github.com/c4rO-0/YouTube-Filter/issues)
 
 # Basic introduction
-- You could get the latest news about your concerned videos by adding keyword slides in the [settings page](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html).
+- You could get the latest news about your concerned videos by adding keyword entries in the [settings page](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html).
 
 - By adding playlist, you could know the update in time. 
 
