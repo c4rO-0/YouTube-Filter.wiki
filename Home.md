@@ -50,15 +50,15 @@ This will show all the videos, whose titles includes "Rick And Morty" in "Adult 
 ## Basic structure of program files
 This extension is mainly coded in JavaScript. The files are divided into 5 parts.
 
-**core** : public functions.
+**lib**: common classes and functions, include jQuery
 
-**settings** : the scripts, HTML and css file for "settings" page.
+**settings** : add and edit keywords
 
-**background** : searching keywords, sending message to tags.
+**background** : search keywords
 
-**content** : the scripts for youtube.com/feed/subscriptions page. (unfinished)
+**content** : run on youtube subscription page, to display results.(unfinished)
 
-**popup** : the scripts, HTML and css file for "popup" page.
+**popup** : popup a window to display results
 
 [[更多规则](https://github.com/c4rO-0/YouTube-Filter/wiki/Structure)]
 
