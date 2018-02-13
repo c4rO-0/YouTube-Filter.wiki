@@ -14,7 +14,11 @@ Welcome to the YouTube-Filter wiki!
 # Basic introduction
 - You could get the latest news about your concerned videos by adding keyword entries in the [settings page](moz-extension://4b5ff6ac-d880-4121-98b2-3f6df36a6933/settings/optionsV6.html).
 
+e.g. I want to know the latest updated "Rick And Morty" on in "Adult Swim" channel, but I don't want to know other animes. Add "Rick And Morty;Adult Swim" in this extension, you could do that!
+
 - By adding playlist, you could know the update in time. 
+
+e.g. I want to know the latest update of "Music Videos" playlist created by "Mike Tompkins". Add "Music Videos;Mike Tompkins" in this extension, and check `playlist`.
 
 [[more introduction](https://github.com/c4rO-0/YouTube-Filter/wiki/Introduction)]
 
